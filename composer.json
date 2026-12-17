@@ -2,7 +2,7 @@
     "name": "alashqar/laravel-idempotency",
     "description": "Idempotent request handling for Laravel APIs — safe retries for payments and any unsafe HTTP method, backed by a database unique constraint.",
     "keywords": ["laravel", "idempotency", "api", "payments", "middleware", "retry", "exactly-once", "fintech"],
-    "homepage": "https://github.com/mohammedname2002/laravel-idempotency",
+    "homepage": "https://github.com/mohammed-a-ashqar/laravel-idempotency",
     "license": "MIT",
     "authors": [
         {

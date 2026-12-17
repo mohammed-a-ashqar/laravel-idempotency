@@ -1,6 +1,6 @@
 # Laravel Idempotency
 
-[![tests](https://github.com/mohammedname2002/laravel-idempotency/actions/workflows/tests.yml/badge.svg)](https://github.com/mohammedname2002/laravel-idempotency/actions)
+[![tests](https://github.com/mohammed-a-ashqar/laravel-idempotency/actions/workflows/tests.yml/badge.svg)](https://github.com/mohammed-a-ashqar/laravel-idempotency/actions)
 [![Latest Version](https://img.shields.io/packagist/v/alashqar/laravel-idempotency.svg)](https://packagist.org/packages/alashqar/laravel-idempotency)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
